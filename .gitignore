@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+malimg_dataset/
+*.keras
+*.h5

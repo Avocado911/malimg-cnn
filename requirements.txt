@@ -1,0 +1,7 @@
+keras>=3
+tensorflow
+numpy
+pandas
+matplotlib
+pillow
+scikit-learn

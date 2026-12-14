@@ -4,6 +4,8 @@ A small CNN, trained from scratch, that recognises which of **25 malware familie
 
 **Test set: 954 of 957 samples right · macro F1 0.9917 · 22 of 25 families perfect.**
 
+Short write-up on my portfolio: [alfredomunoz.pages.dev/en/projects/malimg](https://alfredomunoz.pages.dev/en/projects/malimg/)
+
 <p align="center">
   <img src="assets/families.png" alt="One sample of each of the 25 Malimg families, as grayscale images" width="100%">
 </p>
@@ -82,3 +84,7 @@ This was my individual final project for *Artificial Intelligence* in the Softwa
 
 - L. Nataraj, S. Karthikeyan, G. Jacob, B. S. Manjunath. *Malware Images: Visualization and Automatic Classification*. VizSec 2011.
 - Malimg dataset: [kaggle.com/datasets/manmandes/malimg](https://www.kaggle.com/datasets/manmandes/malimg)
+
+---
+
+Alfredo Muñoz · [portfolio](https://alfredomunoz.pages.dev/en/) · [GitHub](https://github.com/Avocado911)

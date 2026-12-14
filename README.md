@@ -76,7 +76,7 @@ The notebook was written and run on Kaggle, where the dataset is one click away:
 
 Locally: `pip install -r requirements.txt`, download the dataset and point the first cell to it.
 
-The notebook text is in **Spanish**: this was my individual final project for *Artificial Intelligence* in the Software Engineering (Cybersecurity) degree at U-tad, 2026. It includes a section on how AI tools were used during the work.
+This was my individual final project for *Artificial Intelligence* in the Software Engineering (Cybersecurity) degree at U-tad, 2026. [`notebook/malimg.ipynb`](notebook/malimg.ipynb) is an English translation of the text, comments and messages (same code and results; the plots come from the original run, so their titles are in Spanish); [`notebook/malimg-es.ipynb`](notebook/malimg-es.ipynb) is the original, exactly as submitted. Both include a section on how AI tools were used during the work.
 
 ## References
 
